@@ -1,0 +1,14 @@
+<h1>Tarefas</h1>
+
+<div class="assignament-container">
+    {{#each assignaments}}
+    <div class="assignament-card">
+        <h3>{{this.name}}</h3>
+        <p>{{this.assignament}}</p>
+        <a href="/assignament/{{this.id}}">Ver detalhes</a>
+    </div>
+    {{/each}}
+    {{#unless assignaments.length}}
+    <p>Nenhuma tarefa cadastrada.</p>
+    {{/unless}}
+</div>

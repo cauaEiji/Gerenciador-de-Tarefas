@@ -1,0 +1,11 @@
+<h1>{{assignament.name}}</h1>
+
+<div class="assignament-details">
+    <p>{{assignament.assignament}}</p>
+    <div class="assignament-actions">
+        <a href="/assignament/edit/{{assignament.id}}">Editar</a>
+        <form action="/assignament/remove/{{assignament.id}}" method="post">
+            <input type="submit" value="Excluir">
+        </form>
+    </div>
+</div>

@@ -1,0 +1,16 @@
+<h1>Editar tarefa</h1>
+
+<form action="/assignament/updateassignament" method="post" class="form">
+    <input type="hidden" name="id" value="{{assignament.id}}">
+    <div class="form-control">
+        <label for="name">Nome:</label>
+        <input type="text" name="name" value="{{assignament.name}}" placeholder="Digite o Nome">
+    </div>
+
+    <div class="form-control">
+        <label for="assignament">Atribuicao:</label>
+        <input type="text" name="assignament" value="{{assignament.assignament}}" placeholder="Digite o que seria esta tarefa">
+    </div>
+
+    <input type="submit" value="Salvar">
+</form>
